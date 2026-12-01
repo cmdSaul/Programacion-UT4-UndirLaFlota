@@ -43,7 +43,15 @@ public class Barco {
     public String toString() {
         ", longitud: \"" + longitud + "\"" +
         ", vidas: \"" + "\"" + vidas + "\"" +
-        ""
+        ", esVertical: \"" + "\"" + esVertical + "\"" +
+        ", longitud: \"" + "\"" + longitud + "\"" +
+        ", vidas: \"" + "\"" + vidas + "\"" +
+        "}" + Util.RESET;
+    }
+
+
+    public boolean estaEn() {
+        if (Barco)
     }
 
 }
