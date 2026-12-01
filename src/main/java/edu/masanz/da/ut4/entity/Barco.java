@@ -39,4 +39,11 @@ public class Barco {
         }
         this.longitud = generador.nextInt(Util.LONG_MIN_BARCO, Util.LONG_MAX_BARCO);
     }
+
+    public String toString() {
+        ", longitud: \"" + longitud + "\"" +
+        ", vidas: \"" + "\"" + vidas + "\"" +
+        ""
+    }
+
 }
